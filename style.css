@@ -1,0 +1,436 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5ef;
+    color: #171c19;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #171c19;
+    color: white;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone {
+    background-color: #f5d82f;
+    color: #171c19;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.logo h3 {
+    font-size: 13px;
+}
+
+.logo p {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.botao-menu {
+    background-color: #f5d82f;
+    color: #171c19;
+    padding: 12px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* BANNER */
+
+.banner {
+    background-color: #171c19;
+    color: white;
+    padding: 65px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.texto-banner {
+    max-width: 480px;
+}
+
+.subtitulo {
+    color: #f5d82f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.banner h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.banner h1 span {
+    color: #f5d82f;
+}
+
+.texto-banner > p {
+    font-size: 13px;
+    color: #c4c4c4;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #f5d82f;
+    color: #171c19;
+    padding: 12px 18px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* IMAGEM DO PNEU */
+
+.imagem-pneu {
+    background-color: #f5d82f;
+    width: 45%;
+    height: 250px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.roda {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: repeating-conic-gradient(
+        #151a18 0deg 8deg,
+        #333b37 8deg 12deg
+    );
+    border: 10px solid #111;
+    box-shadow: 5px 10px 15px #555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(-20deg);
+}
+
+.aro {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 8px solid #9da39f;
+    background: conic-gradient(
+        #e2e4df,
+        #777e7a,
+        #e2e4df,
+        #777e7a,
+        #e2e4df
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.miolo {
+    width: 30px;
+    height: 30px;
+    background-color: #303633;
+    border: 5px solid #bfc3bf;
+    border-radius: 50%;
+}
+
+.sombra {
+    position: absolute;
+    bottom: 25px;
+    width: 130px;
+    height: 15px;
+    background-color: #a38e26;
+    border-radius: 50%;
+    filter: blur(6px);
+}
+
+/* SERVIÇOS */
+
+.servicos {
+    padding: 45px 6%;
+}
+
+.titulo-secao > p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.titulo-secao h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #e5e5dc;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.card-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.icone-servico {
+    background-color: #f7f4dc;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.card-topo p {
+    font-size: 10px;
+    color: #777;
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.card > p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* ATENDIMENTO */
+
+.atendimento {
+    background-color: #eaeae3;
+    padding: 55px 6%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.texto-atendimento > p:first-child {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.texto-atendimento h2 {
+    font-size: 35px;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.texto-atendimento > p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.aviso {
+    background-color: #f5f5ef;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.aviso p {
+    color: #777;
+    margin-top: 5px;
+}
+
+/* FORMULÁRIO */
+
+.formulario {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.formulario h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.formulario > p {
+    font-size: 10px;
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #deded5;
+    border-radius: 4px;
+    background-color: #fafaf7;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #d8bd20;
+}
+
+.campo textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 14px;
+    background-color: #f5d82f;
+    color: #171c19;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover,
+.botao:hover,
+.botao-menu:hover {
+    background-color: #dfc21d;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #171c19;
+    color: white;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer h3 {
+    font-size: 13px;
+}
+
+footer p {
+    font-size: 10px;
+    color: #aaa;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+    }
+
+    .imagem-pneu {
+        width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .atendimento {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .campos {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
